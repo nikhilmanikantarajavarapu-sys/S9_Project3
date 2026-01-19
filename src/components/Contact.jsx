@@ -1,5 +1,5 @@
 import { Link } from "react-router-dom";
-import "./styles.css";
+import "./style.css";
 
 function Contact() {
   return (
@@ -19,8 +19,8 @@ function Contact() {
       <div className="center-wrapper">
         <div className="about-box">
           <h2>About Me</h2>
-          <p><b>Name:</b> N.S.V. Shashank</p>
-          <p><b>ID No:</b> 2500030034</p>
+          <p><b>Name:</b> Nikhil</p>
+          <p><b>ID No:</b> 2500030163</p>
           <p><b>Branch:</b> CSE</p>
         </div>
       </div>
